@@ -1,6 +1,25 @@
 {
   "ads": [
     {
+      "id": "index:7187375",
+      "source": "index",
+      "watchId": "zagreb_apartments",
+      "title": "Visoko prizemlje u centru Velike Gorice – 73,88 m², 3 spavaće sobe (bez provizije za kupca)",
+      "url": "https://www.index.hr/oglasi/nekretnine/prodaja-stanova/oglas/visoko-prizemlje-u-centru-velike-gorice-73-88-m-3-spavace-sobe-bez-provizije-za-kupca/7187375",
+      "priceEur": 240000.0,
+      "location": "Velika Gorica, Zagrebačka, Galženica",
+      "category": "Stanovi",
+      "description": "Stan u centru Velike Gorice – Gdje se susreću komfor i praktičnost\n\n​Tražite nekretninu koja spaja miran obiteljski život s izvrsnom prometnom povezanošću? \nNa tržište stavljamo stan površine 73,88 m² na jednoj od najtraženijih mikrolokacija u Velikoj Gorici.\n​\n​✅ Vrhunska lokacija: U krugu od 100 metara nalazi se kompletna infrastruktura – od obrazovnih i zdravstvenih ustanova (OŠ, dječji vrtić, Dom zdravlja) do ključnih prometnih čvorišta za Zagreb i Sisak.\n✅ Energetska učinkovitost: Zgrada je 2019. prošla kompletnu energetsku obnovu (kamena vuna 14 cm, PVC stolarija, razdjelnici), što jamči minimalne troškove održavanja.\n✅ Funkcionalnost: S trenutne tri spavaće sobe i prostranim dnevnim dijelom, stan je idealan za moderne obitelji ili kao stabilna nekretnina za najam.\n✅ Useljivo odmah: Bez potrebe za čekanjem ili dugotrajnim procesima – nekretnina je spremna za primopredaju.\n​Tehnički detalji:\n​Visoko prizemlje u mirnom i zelenom okruženju.\n​Priloženo spremište u podrumu i osiguran prostor za bicikle.\n​Javni parking pod povlaštenim uvjetima.\n​\n\n​Za više informacija ili dogovor termina razgleda, slobodno nam se obratite:\n​\n M&M Group Real Estate\n+385 98 274 890",
+      "imageUrl": "https://www.index.hr/oglasi/api/image/direct/c5c91283-1b11-47e5-a496-cadb320a0e96/b1079399-28b7-4f39-a2b0-06c5d03c03d7.jpg",
+      "postedAtMillis": 1796520406582,
+      "houseType": "unknown",
+      "rooms": 3.0,
+      "yardM2": null,
+      "livingM2": 73.88,
+      "isNewBuild": false,
+      "nearSea": false
+    },
+    {
       "id": "index:7689717",
       "source": "index",
       "watchId": "zagreb_apartments",
