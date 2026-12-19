@@ -1,6 +1,44 @@
 {
   "ads": [
     {
+      "id": "index:7546109",
+      "source": "index",
+      "watchId": "zagreb_apartments",
+      "title": "PRODAJA, NOVOGRADNJA, STAN, D2 + VPM, SESVETE, 70m²,3-soban",
+      "url": "https://www.index.hr/oglasi/nekretnine/prodaja-stanova/oglas/prodaja-novogradnja-stan-d2-vpm-sesvete-70m-3-soban/7546109",
+      "priceEur": 284710.0,
+      "location": "Sesvete PRODAJA, NOVOGRADNJA, STAN, D",
+      "category": "Stanovi",
+      "description": "PRODAJA, NOVOGRADNJA, STAN, D2 + VPM, SESVETE, 70m²,3-soban\n\nProdaje se stan na uvučenom katu zgrade D, neto stambene površine 63,40 m², s terasom površine 15,50 m² i pripadajućim vanjskim parkirnim mjestom površine 12,50m².\n\nUkupna obračunska površina iznosi 69,78 m².\n\nPočetak radova planiran je za rujan 2026. godine, a očekivani završetak gradnje je u prvom kvartalu 2028. godine.\n\nStan će biti opremljen sustavom grijanja putem dizalice topline, podnim grijanjem u kupaonici te unutarnjim klima jedinicama u spavaćim sobama i dnevnom boravku.\n\nPredviđeni su PVC vanjska stolarija s troslojnim ostakljenjem i komarnicima, troslojni parket i keramika prve klase.\n\nSAŽETAK: \nEtaža: uvučeni kat\nNeto stambena površina: 63,40 m² \nTerasa: 15,50 m²\nParking: vanjsko parkirno mjesto\nObračunska površina: 69,78 m² \nGrijanje: dizalica topline \nKlima: spavaće sobe + dnevni boravak \nStolarija: PVC, troslojno ostakljenje \nFasada: kamena vuna 15 cm \nEnergetski razred: A / A+ \nVisina stropa: cca 2,60 m \nPočetak radova: 09/2026. \nOčekivani završetak: 1. kvartal 2028. \nCijena: 284.710,00 €\n\nID KOD AGENCIJE: 1181\n\nMaklen nekretnine d.o.o.\nMob: +385 99 656 6756\nE-mail: info@maklen.hr\nwww.maklen.hr",
+      "imageUrl": "https://www.index.hr/oglasi/api/image/direct/2f6cd517-e932-4819-a828-fcb8b502314b/e5651d19-04a2-4926-afab-a484b69a4a2a.png",
+      "postedAtMillis": 1797688138449,
+      "houseType": "unknown",
+      "rooms": 3.0,
+      "yardM2": null,
+      "livingM2": 70.0,
+      "isNewBuild": true,
+      "nearSea": false
+    },
+    {
+      "id": "index:7546116",
+      "source": "index",
+      "watchId": "zagreb_apartments",
+      "title": "PRODAJA, NOVOGRADNJA, STAN A2 + VPM, SESVETE, 71m², 3-soban",
+      "url": "https://www.index.hr/oglasi/nekretnine/prodaja-stanova/oglas/prodaja-novogradnja-stan-a2-vpm-sesvete-71m-3-soban/7546116",
+      "priceEur": 290830.0,
+      "location": "Sesvete PRODAJA, NOVOGRADNJA, STAN A",
+      "category": "Stanovi",
+      "description": "PRODAJA, NOVOGRADNJA, STAN A2 + VPM, SESVETE, 71m², 3-soban\n\nProdaje se stan na uvučenom katu zgrade A, neto stambene površine 63,40 m², s terasom površine 21,50 m² i pripadajućim vanjskim parkirnim mjestom površine 12,50 m².\n\nUkupna obračunska površina iznosi 71,28 m².\n\nPočetak radova planiran je za rujan 2026. godine, a očekivani završetak gradnje je u prvom kvartalu 2028. godine.\n\nStan će biti opremljen dizalicom topline, podnim grijanjem u kupaonici te unutarnjim klima jedinicama u spavaćim sobama i dnevnom boravku.\n\nPredviđeni su PVC stolarija s troslojnim ostakljenjem, komarnici, troslojni parket i keramika prve klase.\n\nSAŽETAK: \nEtaža: uvučeni kat \nNeto stambena površina: 63,40 m² \nTerasa: 21,50 m² \nParking: vanjsko parkirno mjesto \nObračunska površina: 71,28 m² \nGrijanje: dizalica topline \nKlima: spavaće sobe + dnevni boravak \nFasada: kamena vuna 15 cm \nEnergetski razred: A / A+ \nVisina stropa: cca 2,60 m \nPočetak radova: 09/2026. \nOčekivani završetak: 1. kvartal 2028. \nCijena: 290.830,00 €\n\nID KOD AGENCIJE: 1174\n\nMaklen nekretnine d.o.o.\nMob: +385 99 656 6756\nE-mail: info@maklen.hr\nwww.maklen.hr",
+      "imageUrl": "https://www.index.hr/oglasi/api/image/direct/2f6cd517-e932-4819-a828-fcb8b502314b/ad7e9345-0640-4da2-b380-3f610ccfa2e6.png",
+      "postedAtMillis": 1797688115777,
+      "houseType": "unknown",
+      "rooms": 3.0,
+      "yardM2": null,
+      "livingM2": 71.28,
+      "isNewBuild": true,
+      "nearSea": false
+    },
+    {
       "id": "index:7545603",
       "source": "index",
       "watchId": "zagreb_apartments",
