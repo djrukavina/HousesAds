@@ -1,6 +1,25 @@
 {
   "ads": [
     {
+      "id": "index:7624147",
+      "source": "index",
+      "watchId": "zagreb_apartments",
+      "title": "Dugo Selo – 4-sobni stan, VPM i spremište, 86 m² – BEZ PROVIZIJE",
+      "url": "https://www.index.hr/oglasi/nekretnine/prodaja-stanova/oglas/dugo-selo-4-sobni-stan-vpm-i-spremiste-86-m-bez-provizije/7624147",
+      "priceEur": 284432.0,
+      "location": "Dugo Selo - Centar Dugo Selo –",
+      "category": "Stanovi",
+      "description": "U mirnom i dobro povezanom dijelu Dugog Sela prodaje se prostran četverosoban stan na 1. katu kvalitetne novogradnje.\n\nStan ima 85,76 m² obračunske površine, dok zatvoreni dio iznosi 81,62 m², uz natkrivenu terasu površine 8,28 m². Funkcionalan obiteljski raspored uključuje prostrani dnevni boravak s kuhinjom i blagovaonicom, tri spavaće sobe, kupaonicu, zaseban WC, hodnik i ostavu.\n\nStan se nalazi u prvoj zgradi projekta, koja je trenutno u naprednijoj fazi gradnje. Od ukupno sedam stanova dostupna su još samo tri.\n\nTehnički standard uključuje Vaillant dizalicu topline, podno grijanje s individualnom regulacijom po prostorijama, Mitsubishi klimatizaciju, troslojnu PVC stolariju, komarnike i električne aluminijske rolete. Predviđeni su kvalitetan parket, talijanska keramika te kvalitetna sanitarna oprema. Zgrada ima lift, video portafon, video nadzor i protuprovalna vrata.\n\nCijeli stambeni niz bit će pod kontroliranim ulazom s rampom, čime se dodatno povećava privatnost stanara.\nLokacija je posebno praktična za obiteljski život – škola, vrtić, trgovina, javni prijevoz i centar Dugog Sela dostupni su na kratkoj udaljenosti.\n\nCijena od 284.432 € uključuje PDV, spremište i jedno vanjsko parkirno mjesto. Postoji i mogućnost kupnje dodatnog parkirnog mjesta, ovisno o raspoloživosti.\n\nBEZ PROVIZIJE ZA KUPCA.\n\nKupcima koji nekretninu kupuju preko nas omogućujemo besplatno kreditno posredovanje putem naših partnera.\n\nID KOD AGENCIJE: H-2026-005\n\n095 318 0787\r\nprodaja@hefest.hr\r\nwww.hefest.hr\r\n\r\nHEFEST NEKRETNINE",
+      "imageUrl": "https://www.index.hr/oglasi/api/image/direct/0b73ed6d-07e3-4f0e-2c5b-08df0f3cb2de/ed78376b-7447-4218-8153-b3bfef763dc1.jpg",
+      "postedAtMillis": 1797852538148,
+      "houseType": "row",
+      "rooms": 4.0,
+      "yardM2": null,
+      "livingM2": 88.44,
+      "isNewBuild": true,
+      "nearSea": false
+    },
+    {
       "id": "index:7263115",
       "source": "index",
       "watchId": "zagreb_apartments",
