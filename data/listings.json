@@ -1,6 +1,25 @@
 {
   "ads": [
     {
+      "id": "index:7513454",
+      "source": "index",
+      "watchId": "zagreb_apartments",
+      "title": "Zagreb, Špansko, Vilima Korajca, luksuzan dvosoban stan 62 m²",
+      "url": "https://www.index.hr/oglasi/nekretnine/prodaja-stanova/oglas/zagreb-spansko-vilima-korajca-luksuzan-dvosoban-stan-62-m/7513454",
+      "priceEur": 290000.0,
+      "location": "Špansko Zagreb, Špansko, Vilima Korajca, luksuzan dvosoban stan",
+      "category": "Stanovi",
+      "description": "Zagreb, Špansko, novogradnja, u potpunosti novo namješten i opremljen stan u ulici Vilima Korajca.Sastoji se od ulaznog hodnika, kupaonice, dnevnog boravka s blagovaonicom, kuhinjom i izlazom na terasu, te spavaće sobe.Stan je opremljen svim kućanskim aparatima (perilica posuđa, perilica rublja, sušilica, klima uređaj, 2 velika TVa, hladnjak sa zamrzivačem, itd.)Orijentacija jugo istok, grijanje na toplanu s vlastitom regulacijom i obračunom potrošnje.Stanu pripada parkirno mjesto u garaži.Za sve dodatne informacije stojimo na raspolaganju.\nZa ovu nekretninu kontaktirajte asistenta u prodaji na broj telefona +385 91 575 8909.\n\nViše na Eurovilla.hr, ID: 478534\n\nDirektan link: https://eurovilla.hr/nekretnina/zagreb-spansko-vilima-korajca-luksuzan-dvosoban-stan-62-m2/478534/",
+      "imageUrl": "https://www.index.hr/oglasi/api/image/direct/106e4d69-e82c-46e1-a15d-2b62acebbe95/95b57b31-eba3-4da3-93b5-8e53f9ec3910.jpg",
+      "postedAtMillis": 1798343385817,
+      "houseType": "unknown",
+      "rooms": 2.0,
+      "yardM2": null,
+      "livingM2": 61.75,
+      "isNewBuild": true,
+      "nearSea": false
+    },
+    {
       "id": "index:7322177",
       "source": "index",
       "watchId": "zagreb_apartments",
