@@ -1,6 +1,25 @@
 {
   "ads": [
     {
+      "id": "index:6808749",
+      "source": "index",
+      "watchId": "zagreb_apartments",
+      "title": "ODRA- stanovi u novogradnji-S4 prizemlje- 76,37 m2 (3S)- 244.384 €",
+      "url": "https://www.index.hr/oglasi/nekretnine/prodaja-stanova/oglas/odra-stanovi-u-novogradnji-s4-prizemlje-76-37-m2-3s-244-384/6808749",
+      "priceEur": 244384.0,
+      "location": "Odra ODRA- stanovi u novogradnji-S",
+      "category": "Stanovi",
+      "description": "Agencija Adra La Mar Nekretnine posreduje u prodaji stanova u novogradnji u ODRI. Ukupno 16 stanova raspoređenih u dvije stambene zgrade.\n\nPredviđeno useljenje krajem jeseni 2027. godine.\nZgrade se sastoje od prizemlja gdje su smještena 4 stana, I. kata sa 4 stana te II. kata na kojemu se nalazi 8 spremišta.\n\n*Projekt je u fazi ishođenja građevinske dozvole te se trenutno primaju rezervacije\n\nUz stan je obvezna kupnja vanjskog parkirnog mjesta po cijeni od 10.000 € te spremišta za koja su cijene iskazane niže u oglasu.\n\n**MALE STANOVE MOGUĆE JE KUPITI ISKLJUČIVO PUTEM GOTOVINE.\n\nZGRADA 1\nPrizemlje\nS1 - PRODANO\nS2 - Stan 76,37 m2 (3S) = 244.384,00 Eur\nS3 - Stan 35,22 m2 (2S)= 123.270,00 Eur\nS4 - Stan 76,37 m2 (3S) = 244.384,00 Eur\n\nPrvi kat\nS5 - PRODANO\nS6 - PRODANO\nS7 - PRODANO\nS8 - PRODANO\n\nUvučeni kat II\nSpremište 1 -PRODANO\nSpremište 2 - 17,28 m2 + balkon 4,73 m2 = 34.370,00 Eur\nSpremište 3 - 17,64 m2 + balkon 4,56 m2 = 34.860,00 Eur\nSpremište 4 - 27,07 m2 + balkon 15,53 m2 = 55.744,00 Eur\n\nSpremište 5 - PRODANO\nSpremište 6 - PRODANO\nSpremište 7 - PRODANO\nSpremište 8 - PRODANO\n\nZGRADA 2\nPrizemlje\nS001 - Stan 28,16 m2 ( 1S) = 98.560,00 Eur\nS002 - Stan 76,37 m2 (3S) = 244.384,00 Eur\n\nS003 Stan 35,22 m2 (2S) = 123.270,00 Eur\nS004 - Stan 76,37 m2 (3S) = 244.384,00 Eur\n\nPrvi kat\nS101 -PRODANO\nS102 - Stan 76,37 m2 (3S) = 244.384,00 Eur\nS103 - PRODANO\nS104 - Stan 76,37 m2 (3S) = 244.384,00 Eur\n\nUvučeni kat\nSpremište 1 - 17,28 m2 = 30.240,00 Eur\nSpremište 2 - 17,28 m2 + balkon 4,73 m2 = 34.370,00 Eur\nSpremište 3 - 17,64 m2 + balkon 4,56 m2 = PRODANO\nSpremište 4 - 27,07 m2 + balkon 15,53 m2 = 55.744,00 Eur\nSpremište 5 - 17,28 m2 = 30.240,00 Eur\nSpremište 6 - 17,28 m2 + balkon 4,73 m2 = 34.370,00 Eur\nSpremište 7 - 17,64 m2 + balkon 4,56 m2 = PRODANO\nSpremište 8 - 27,07 m2 + balkon 15,53 m2 = 55.744,00 Eur\n\nZa više informacija kontaktirajte nas na 099/ 2746 196 (Magdalena) ili na lamarnekretnine@gmail.com\n\nAdria La Mar nekretnine d.o.o.\nTeslina 14/1, Zagreb\n\nZa više informacija:\n\nMagdalena Bišćan Anić\nEmail: magdalena.lamarnekretnine@gmail.com\n\nID NEKRETNINE: iro-1007",
+      "imageUrl": "https://www.index.hr/oglasi/api/image/direct/5b3a2ea1-f797-430c-87e0-dff18b48e7a8/a41981e1-97ef-491c-988e-8a02cad5d08f.png",
+      "postedAtMillis": 1798490083206,
+      "houseType": "row",
+      "rooms": 3.0,
+      "yardM2": null,
+      "livingM2": 76.37,
+      "isNewBuild": true,
+      "nearSea": false
+    },
+    {
       "id": "index:7408813",
       "source": "index",
       "watchId": "zagreb_apartments",
