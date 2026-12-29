@@ -1,6 +1,25 @@
 {
   "ads": [
     {
+      "id": "index:7577263",
+      "source": "index",
+      "watchId": "zagreb_apartments",
+      "title": "PRODAJA, VELIKA GORICA – NOVOGRADNJA | 3-SOBNI STAN 74,90m² S LOGGIJOM",
+      "url": "https://www.index.hr/oglasi/nekretnine/prodaja-stanova/oglas/prodaja-velika-gorica-novogradnja-3-sobni-stan-74-90m-s-loggijom/7577263",
+      "priceEur": 277130.0,
+      "location": "Kromosovo naselje PRODAJA, VELIKA GORICA – NOVOGRADNJA |",
+      "category": "Stanovi",
+      "description": "PRODAJA, VELIKA GORICA – NOVOGRADNJA | 3-SOBNI STAN 74,90m² S LOGGIJOM\nPRODAJA, STAN, VELIKA GORICA – NOVOGRADNJA, 74,90m² (3-SOBNI)\n\nStan A-56 sastoji se od ulaznog hodnika, kuhinje s blagovaonicom i dnevnim boravkom, dve spavaće sobe, dvije kupaonice i loggie/natkrivenog balkona.\n\nObvezna kupnja dva garažna parkirna mjesta.\n\nGreen Side Residence smješten je u Velikoj Gorici, svega 10 kilometara od Zagreba i približno 3 kilometra od Međunarodne zračne luke Zagreb. Zahvaljujući neposrednoj blizini dviju autocesta, lokacija omogućuje izvrsnu prometnu povezanost sa Zagrebom i ostalim dijelovima Hrvatske.\n\nOkružen zelenilom, a istovremeno u blizini svih važnih gradskih sadržaja, projekt nudi idealan spoj mira, privatnosti i praktičnosti za svakodnevni život.\n\nStan se nalazi u modernoj višestambenoj zgradi koja je dio stambenog kompleksa s ukupno 165 stambenih jedinica. Projekt je osmišljen prema suvremenim standardima stanovanja te uključuje:\n\nmodernu novogradnju visoke kvalitete\nlift\ngaražna parkirna mjesta uz obveznu kupnju\nspremišta\nposlovne sadržaje u prizemlju\n\nPlanirani rok useljenja je 08/2028.\n\nOvaj projekt idealan je izbor za obitelj koja traži komfor, funkcionalan prostor i kvalitetan vanjski dio, uz prednost mirne lokacije i odlične povezanosti.\n\nPreporuka agencije!\nUSLUGA KREDITNOG POSREDOVANJA: Opereta ekspert pruža besplatnu uslugu kreditnog posredovanja, uspoređujući ponude više banaka na jednom mjestu. Naš tim objašnjava sve opcije i vodi vas kroz cijeli proces – od konzultacija do isplate kredita, kako biste donijeli informiranu financijsku odluku i uštedjeli vrijeme.",
+      "imageUrl": "https://www.index.hr/oglasi/api/image/direct/f969206c-a8dc-4efc-aacf-cb8f13a84fcb/86c02b76-ff03-4f03-b37a-acacffe76507.jpg",
+      "postedAtMillis": 1798581695496,
+      "houseType": "unknown",
+      "rooms": 3.0,
+      "yardM2": null,
+      "livingM2": 75.0,
+      "isNewBuild": true,
+      "nearSea": false
+    },
+    {
       "id": "index:7518309",
       "source": "index",
       "watchId": "zagreb_apartments",
